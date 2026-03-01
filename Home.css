@@ -1,0 +1,20 @@
+.page {
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .page h1 {
+    color: #ffffff;
+  }
+  
+  .page p {
+    color: #f1f5f9;
+  }
+  
+  .page img {
+    width: 500px;
+    margin-top: 20px;
+    border-radius: 8px;
+  }
+  

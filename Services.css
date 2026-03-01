@@ -1,0 +1,36 @@
+/* Page background */
+
+/* Heading */
+.page h1 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  /* Service list */
+  .page ul {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 0 auto 20px;
+  }
+  
+  .page ul li {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  /* Image styling */
+  .page img {
+    display: block;
+    margin: 20px auto;
+    width: 500px;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  }
+  

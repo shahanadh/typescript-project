@@ -1,0 +1,21 @@
+.footer {
+    background: linear-gradient(90deg, #a6aebc, #1e3c72);
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+  }
+  
+  .footer p {
+    margin: 6px 0;
+    font-size: 14px;
+  }
+  
+  .footer a {
+    color: #ff00fb;
+    font-weight: 500;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  
